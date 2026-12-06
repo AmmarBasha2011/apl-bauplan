@@ -1,0 +1,20 @@
+{
+  "name": "bauplan",
+  "package": "bauplan",
+  "version": "1.0.0",
+  "title": "مكتبة bauplan — مكتبة bauplan للغة APL للغة APL",
+  "description": "مكتبة bauplan للغة APL. كلمات عربية للغة APL تلف حزمة bauplan.",
+  "entry": "bauplan_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bauplan"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bauplan"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bauplan"
+}
