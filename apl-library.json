@@ -3,7 +3,7 @@
  "package": "bauplan",
  "version": "1.0.0",
  "title": "مكتبة bauplan للغة APL",
- "description": "مكتبة bauplan للغة APL. كلمات عربية للغة APL تلف حزمة bauplan.",
+ "description": "التعامل مع منصة Bauplan بأسماء عربية: حالات إنشاء الجداول وتطبيقها.",
  "entry": "bauplan_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
